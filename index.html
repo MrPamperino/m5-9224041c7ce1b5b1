@@ -109,6 +109,9 @@
   </div>
   <h1 style="margin-top:28px">Jupiter Perps (separado — não entra no total)</h1>
   <div id="perps" class="note" style="margin-top:6px"></div>
+  <div id="perpsSummary" class="note" style="margin-top:10px"></div>
+  <div style="overflow-x:auto"><table id="perpsHist" style="margin-top:10px;font-size:12px"></table></div>
+  <div id="perpsNote" class="note"></div>
   <h1 style="margin-top:28px">Recent activity (PT)</h1>
   <div id="realized" class="note" style="margin-top:6px"></div>
   <div id="activity" class="note" style="margin-top:6px"></div>
@@ -121,14 +124,14 @@
 const OWNER = "5MefLSkN3mhKVe3gtXHnz2gjAkrkn6P5r9ufL4wi849r";
 /*DATA_START*/
 const DATA = {
- "asOf": "2026-12-11 17:13:59 PT",
+ "asOf": "2026-12-11 17:47:33 PT",
  "positions": [
   {
    "id": "4rbshw9h",
    "symbol": "BAG",
    "mint": "4RbsHw9H3EayjgfWXq2KaLvbREFua8wkER3gdLViLK3T",
    "holdings": 2796087.97841,
-   "mark": 9.343060748484137e-05,
+   "mark": 9.88210408015945e-05,
    "avg": 0.0002891693977157748,
    "lastBuy": {
     "time": "2026-10-03 00:47:39",
@@ -144,7 +147,7 @@ const DATA = {
    "symbol": "ZCAT",
    "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
    "holdings": 761.043566458,
-   "mark": 0.01633751590730128,
+   "mark": 0.01598252031141618,
    "avg": null
   },
   {
@@ -160,7 +163,7 @@ const DATA = {
    "symbol": "SOL",
    "mint": "So11111111111111111111111111111111111111112",
    "holdings": 0.368317147,
-   "mark": 56.97,
+   "mark": 56.76,
    "avg": 1.6641364785549884,
    "lastBuy": {
     "time": "2026-12-05 13:34:07",
@@ -728,15 +731,422 @@ const DATA = {
    "asset": "BTC",
    "sizeUsd": 1012054.16,
    "collateralUsd": 25335.38,
-   "entry": 48101.304008,
-   "mark": 46860.6,
-   "leverage": 39.95,
-   "upnl": 26104.48,
-   "liq": 49276.59,
+   "entry": 48101.3,
+   "mark": 46866.89,
+   "leverage": 39.94,
+   "upnl": 24589.48,
+   "upnlGross": 25972.24,
+   "upnlNet": 24589.48,
+   "liq": 49167.58,
+   "fees": 1382.76,
+   "borrowFees": 168.29,
+   "tpsl": [
+    {
+     "type": "sl",
+     "trigger": 47080.0,
+     "sizePct": 100.0
+    }
+   ],
+   "source": "jupiter-perps-api",
    "openTime": 1796901525
   }
  ],
- "perpsChecked": true
+ "perpsChecked": true,
+ "perpsHistory": {
+  "since": "2026-10-01",
+  "positions": [
+   {
+    "market": "BTC",
+    "side": "long",
+    "leverage": 49.9,
+    "sizeUsd": 302502.57,
+    "entry": 81792.13,
+    "exit": 81800.0,
+    "open": "2026-10-22 10:21",
+    "close": "2026-10-22 12:24",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": 29.11,
+    "fees": 431.91,
+    "net": -402.8,
+    "openFee": 211.75,
+    "collateralIn": 6269.97,
+    "openSig": "4SYcMQRYqCRF8zicz9oQTEcu8gBWf6PfAcgjW4KbtEbUfetj323VKgnPuAD4m1dwRiotYVwkhTo1FhKZWEmEKs5y",
+    "closeSig": "5nck7pnJufD7t2Wz2b9KE4WXwAsKLHAa2UTLHYWNzxyq4yKPpptxXjGRuWt4gh72tiE9CSAecWjsCY5bfsYh1EkL"
+   },
+   {
+    "market": "BTC",
+    "side": "long",
+    "leverage": 49.9,
+    "sizeUsd": 282347.86,
+    "entry": 81808.88,
+    "exit": 80895.36,
+    "open": "2026-10-22 12:30",
+    "close": "2026-10-22 17:53",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": -3152.85,
+    "fees": 416.23,
+    "net": -3569.08,
+    "openFee": 197.64,
+    "collateralIn": 5851.84,
+    "openSig": "2796jzMMXxPhEh2MFCMkZ8gFyFGMiSFddo6ZBPpiZgS6tbNGCqevudSYtxRERnEKjFSS53QKL8KTbr81SNWSHP5Q",
+    "closeSig": "4Rt6EZAWzuZGSMPGnnLPqTefaXzjquwsJAEuDLLcF1nPkaHVAgYLEknefF461yb7oa1AqMFVmsDUGBCQ6nkC3nzd"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 25.0,
+    "sizeUsd": 775041.6,
+    "entry": 53286.07,
+    "exit": 54066.9,
+    "open": "2026-12-03 14:12",
+    "close": "2026-12-03 21:23",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": -11357.07,
+    "fees": 1431.77,
+    "net": -12788.84,
+    "openFee": 697.54,
+    "collateralIn": 31715.3,
+    "openSig": "5D3hdp1uTpCVVaxGu284Lmd3FEV3Er5Hh2pWqqXtK1mAUW8wxLrEGhQgENAPRMKc27UyMNsyfk7GY1A1WN2DRRbE",
+    "closeSig": "5cxCyu65FrozHn7UG8yWHgkUKXv8UvwEVCWsysDX4fYMAZuzVctw74Baq8h4SQhRBdiTnPNvvPU9GiYZ45SKs6QL"
+   },
+   {
+    "market": "ETH",
+    "side": "short",
+    "leverage": 25.0,
+    "sizeUsd": 772961.7,
+    "entry": 1567.29,
+    "exit": 1619.57,
+    "open": "2026-12-03 14:16",
+    "close": "2026-12-03 16:04",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": -25787.51,
+    "fees": 1554.95,
+    "net": -27342.46,
+    "openFee": 772.96,
+    "collateralIn": 31711.17,
+    "openSig": "2vuYppNY9ha8ANf6x5sdLm1AzVYLeXNYbZYqvJg7Ny4b4uK4pESBALCfY8oyYZR1HmAZEAi98smje3iEW69Ky5pk",
+    "closeSig": "9NzTKn13yrp2QXnivrKbWmr3o6CWvNPQeQKuYkGSVcwSbrz3y6G27o6qSMCt88p3HKtJdPJjJcRkYfZDe2evdoN"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 30.0,
+    "sizeUsd": 683996.11,
+    "entry": 53577.57,
+    "exit": 46235.42,
+    "open": "2026-12-03 21:53",
+    "close": "2026-12-06 12:31",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": 93733.3,
+    "fees": 1348.59,
+    "net": 92384.71,
+    "openFee": 478.8,
+    "collateralIn": 23289.12,
+    "openSig": "31GoUgHoYUDjZke3aEfK1yBpisjWnY6JHLNzJfbX4kNf4MxMuVZzffHMtNXBzx4DzdLtRqvtQ3risDvHRwDVCVaf",
+    "closeSig": "4Ga2HS5t5HeHdX4orrAQA9iRPNXqJo74k2XnAuTmL9VthpHE7ih9yXLkydPVyjh1R7fwurEyF9wAppGSjJmxrTM7"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 49.4,
+    "sizeUsd": 748198.76,
+    "entry": 46370.9,
+    "exit": 47188.24,
+    "open": "2026-12-06 12:33",
+    "close": "2026-12-06 12:42",
+    "status": "liquidated",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": -13187.89,
+    "fees": 2481.19,
+    "net": -15669.08,
+    "openFee": 523.74,
+    "collateralIn": 15669.08,
+    "openSig": "5AB3VEDwwPJiC8NYgkwhj3MDu2BQueLyvRccyozQb3xmrkAB6kzt4EpLwtTkzdoTGiJ8U72Y57C9yubw7Tf9P7v4",
+    "closeSig": "rVy9qGpAybJStSb4EXysG77kYkiWvCj6oatteAb8VjvHESax7kS9wXfoFaaEXvfXx73Q1zEEBEs19rNywcJjsqa"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 20.0,
+    "sizeUsd": 981762.79,
+    "entry": 46875.12,
+    "exit": 46350.0,
+    "open": "2026-12-06 12:47",
+    "close": "2026-12-06 23:28",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": 10998.33,
+    "fees": 1828.4,
+    "net": 9169.93,
+    "openFee": 883.59,
+    "collateralIn": 49987.92,
+    "openSig": "3bExXLSSLXW8Tb7XMVXo2rrq3Ky2buEs4r7uLjD1pM6KYHJpbyb4hejfc3nCusutZhvxPi22DrTXvfyAgXH4FgKN",
+    "closeSig": "GG578SQTsBhuETRhSof6iyyEx2oVnduS1XkzRUEquNnqxrnsydq7LhkEvkkPuWJM7EbhdQqqgHSCepBkKLtdEeb"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 20.0,
+    "sizeUsd": 1071814.32,
+    "entry": 46533.86,
+    "exit": 46750.0,
+    "open": "2026-12-07 00:45",
+    "close": "2026-12-07 02:00",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": -4978.33,
+    "fees": 1937.11,
+    "net": -6915.44,
+    "openFee": 964.63,
+    "collateralIn": 54572.85,
+    "openSig": "mfvuMx53tyVoERnZ6uCJLjY1D4whT47UhkJGXb5k1FFEnuESgFzehwqaWMqkx25ZDmFQ5CieX7jf9Vzx1YiF2Aw",
+    "closeSig": "54YG947dpqves3JqfNPspd9RyeQPYkf7iYKMLtc38EvG9rwCW2JMQT7WUWf8AqKEaJsjf3WWDsn1bXseE8D7n14t"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 20.0,
+    "sizeUsd": 503956.46,
+    "entry": 47103.37,
+    "exit": 46970.0,
+    "open": "2026-12-07 02:55",
+    "close": "2026-12-07 03:40",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": 1426.93,
+    "fees": 707.66,
+    "net": 719.28,
+    "openFee": 352.77,
+    "collateralIn": 25555.55,
+    "openSig": "4B3bRsnGLnU6ngUT2yvYqRNqFcx4A24izRmyPmJMUrHQE5Zr2jfKYpQDEuAgZ9RHdVxTUyYfa1Xk55zjniLKQxJa",
+    "closeSig": "5tyxkxnZtKJvaU63K6rJwwLdbK44oghfRnvwDxRsacYW2FQVidoNeM68icfCfGvcF3qeTbxKdES9ECn6cf531mhp"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 20.0,
+    "sizeUsd": 1010839.19,
+    "entry": 47923.09,
+    "exit": 47800.0,
+    "open": "2026-12-07 10:19",
+    "close": "2026-12-07 11:44",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": 2596.26,
+    "fees": 1827.64,
+    "net": 768.62,
+    "openFee": 909.76,
+    "collateralIn": 51468.24,
+    "openSig": "5P6M6qbPUnv7y3fgnCiKQTnSBg7cbai1FNC9qNwrUsBAb44xUGR1BFwPhNbjLRaQ7JGUw6SeMam8XqWf6LU7j8Nz",
+    "closeSig": "3yedQg6q9nTkYGP8UXhgXs6S5KpQpR4EJXP3gcmwMYbbLaEiBKyr6kVoBwDKtLRdNMgUTfBn6Q5fNXM4U1kfpVTb"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 20.0,
+    "sizeUsd": 1018311.26,
+    "entry": 47477.78,
+    "exit": 47610.0,
+    "open": "2026-12-07 11:50",
+    "close": "2026-12-07 11:57",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": -2835.9,
+    "fees": 1833.63,
+    "net": -4669.54,
+    "openFee": 916.48,
+    "collateralIn": 51848.72,
+    "openSig": "5GicqiUpG7oRGV36x8gDoh6Zo2kE7UFSthKKABjr67kkJgSrrYDQJ1AerPwVz4ZBgEZsUzgzc7cCRAUkZogkKgmr",
+    "closeSig": "5nE1D13qfACYRuueCMonaMBMC4YH3PCEwjDxaJTWbxg5Zga7f3wnQtdTQ6vbCKTzWs3iMpt7XVbFfxqid6DY6NtE"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 20.0,
+    "sizeUsd": 972373.9,
+    "entry": 47364.72,
+    "exit": 46685.9,
+    "open": "2026-12-07 12:04",
+    "close": "2026-12-07 13:31",
+    "status": "closed",
+    "closeOrders": 3,
+    "partial": true,
+    "gross": 13935.8,
+    "fees": 1612.16,
+    "net": 12323.63,
+    "openFee": 875.14,
+    "collateralIn": 49510.07,
+    "openSig": "2qRxnkxVjsSdVzW1uL7gc9skaNLU5AmcdkNenudc4UE7EsPcY1FNcQFMUfrVwNzRxzFDBD8EKHtjyC1vMNfU3euG",
+    "closeSig": "3Tj18cqQDmC5yq7CdH5i38yf1c8vaVvEDDQWaKrxyhjAD2pLRao2sgwwp5mcQgYnNqTys6g333D4XYGKdWZZvvcZ"
+   },
+   {
+    "market": "ETH",
+    "side": "short",
+    "leverage": 15.0,
+    "sizeUsd": 367429.17,
+    "entry": 1474.04,
+    "exit": 1461.38,
+    "open": "2026-12-07 12:07",
+    "close": "2026-12-07 13:31",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": 3154.54,
+    "fees": 517.23,
+    "net": 2637.31,
+    "openFee": 257.2,
+    "collateralIn": 24755.21,
+    "openSig": "3tUQnHPunsmkHavNyUfXDZ15i1f4SR4PZXjrT84Bc1RsB45NctKG3XjUyvEbwvQAEk12tqTEhuwZFjoM2pdt6BJE",
+    "closeSig": "5jnzhZ3umZwFNHfjdFhMwhUNp2NSzLFVNKzjDXzZ38N4sta3rvimBJA5iXe6VKjBLG7xpyzHq2AfBS48EDW28nJH"
+   },
+   {
+    "market": "BTC",
+    "side": "long",
+    "leverage": 20.0,
+    "sizeUsd": 550585.17,
+    "entry": 46735.12,
+    "exit": 46126.94,
+    "open": "2026-12-07 14:02",
+    "close": "2026-12-07 14:32",
+    "status": "closed",
+    "closeOrders": 2,
+    "partial": true,
+    "gross": -7165.03,
+    "fees": 774.58,
+    "net": -7939.61,
+    "openFee": 385.41,
+    "collateralIn": 27920.25,
+    "openSig": "3Dr76NLTNJrXjoi6T8WAtAyb3Sj3UWvbmsnGawUHn7dQHe6tQGtvdGbUWbeNFswBTdP7BTcibq5EhrtrBSXkwvu",
+    "closeSig": "27b6g5MfYdDQUo1hzqeFHbP8kuW5AUbqa8HHw2ERBiDRJdD4tiAL32sHpDseC4i5CtfWPA5BEt9yoEUzeqe8trcs"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 20.0,
+    "sizeUsd": 1020765.21,
+    "entry": 46284.95,
+    "exit": 48472.1,
+    "open": "2026-12-07 14:40",
+    "close": "2026-12-09 07:08",
+    "status": "liquidated",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": -48235.38,
+    "fees": 3738.51,
+    "net": -51973.89,
+    "openFee": 918.69,
+    "collateralIn": 51973.89,
+    "openSig": "5AKnpRjFuYihNBtfjwadAa6pgTKKyebXDsC7Pn14tyYQ3iXCdEPSDDPF6iFvvozFaQXE9uptVRw4AG2XHuTr7uiu",
+    "closeSig": "oWjp5GVegLFZ9HkZeBzVSFPBbGqWKNPt2j5NqepipYg9eZKEzrniEjSgn9mT4uAxJsF2VSCufS5wWsn6cAkw957"
+   },
+   {
+    "market": "ETH",
+    "side": "short",
+    "leverage": 15.0,
+    "sizeUsd": 767909.9,
+    "entry": 1455.38,
+    "exit": 1443.63,
+    "open": "2026-12-07 14:42",
+    "close": "2026-12-09 08:59",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": 6201.45,
+    "fees": 1721.29,
+    "net": 4480.16,
+    "openFee": 767.91,
+    "collateralIn": 51973.53,
+    "openSig": "52Yy8yr1ugYCht7Nqup6nzb9iswrGZcthrLqR171t9Fsegor8im7czxpCKJ5uomTDzxQbvbm9qsJUtXQ1GcaAw72",
+    "closeSig": "5FB7uCX46jEPSSsp941ZgWiVR1MZD2ReRd9y6B24YSaTC5hNYKJQVrf8cJ62s3FqzAfRDhhdGPT8cMw1kaL8dddc"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 20.0,
+    "sizeUsd": 1108802.66,
+    "entry": 49294.54,
+    "exit": 50550.47,
+    "open": "2026-12-09 12:47",
+    "close": "2026-12-09 23:39",
+    "status": "closed",
+    "closeOrders": 2,
+    "partial": true,
+    "gross": -28250.21,
+    "fees": 1953.02,
+    "net": -30203.24,
+    "openFee": 997.92,
+    "collateralIn": 56453.69,
+    "openSig": "5B2jra5kXx6hq33YNdRUGFPfHFcy8rnS2vrGpab6nhWnEXPj92FeqEEaaZvJbwsqA9baNtjDKkXq3uZYax7WKMxh",
+    "closeSig": "22qNNPPZV16VKNJyp2p2ynzWCnDNvzhQtnTMKPkp5essw91JLqfwjTXeqVPzXLM74sPobs6BHa9nyu94pvmsjfk4"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 39.9,
+    "sizeUsd": 1012054.16,
+    "entry": 48101.3,
+    "exit": null,
+    "open": "2026-12-10 11:18",
+    "close": null,
+    "status": "open",
+    "closeOrders": 0,
+    "partial": false,
+    "gross": 0,
+    "fees": 910.85,
+    "net": null,
+    "openFee": 910.85,
+    "collateralIn": 26246.23,
+    "openSig": "HecYLCjdWscTJmVnd6SUjseujb6VeCnaFMkq15B6hsvGZDmZ3pBZ5Hq1emcnWm3Xw4w1V1sMtXLoqVAw2HL3fbx",
+    "closeSig": null
+   }
+  ],
+  "totals": {
+   "all": {
+    "positions": 17,
+    "closeOrders": 21,
+    "gross": -12874.45,
+    "fees": 26115.87,
+    "net": -38990.34,
+    "liquidations": 2
+   },
+   "october": {
+    "positions": 2,
+    "closeOrders": 2,
+    "gross": -3123.74,
+    "fees": 848.14,
+    "net": -3971.88,
+    "liquidations": 0
+   },
+   "december": {
+    "positions": 15,
+    "closeOrders": 19,
+    "gross": -9750.71,
+    "fees": 25267.73,
+    "net": -35018.46,
+    "liquidations": 2
+   },
+   "positionsOpened": 18,
+   "openCount": 1,
+   "decemberOpened": 16,
+   "octoberOpened": 2
+  }
+ }
 };
 /*DATA_END*/
 const SEED = { asOf: DATA.asOf, positions: DATA.positions };
@@ -810,11 +1220,32 @@ function render() {
       rz.filter(r => r.pnl == null).map(r => ` · ${r.symbol} proceeds ${money(r.proceeds)} (cost unknown)`).join("")
     : "";
   const pp = DATA.perps || [];
+  const tpslTxt = p => (p.tpsl||[]).map(t => `${t.type==="sl"?"SL":t.type==="tp"?"TP":String(t.type||"").toUpperCase()} ${money(t.trigger)}${t.sizePct!=null&&t.sizePct<100?" ("+t.sizePct.toFixed(0)+"%)":""}`).join(" · ");
   document.getElementById("perps").innerHTML = pp.length
     ? pp.map(p => `<div><b style="color:var(--fg)">${p.side} ${p.asset}</b> ${p.leverage!=null?p.leverage.toFixed(1)+"x":""} · tamanho ${money(p.sizeUsd,0)} · colateral ${money(p.collateralUsd)} · entrada ${money(p.entry)} · mark ${p.mark!=null?money(p.mark):"—"} · ` +
-        `uPnL <span class="${cls(p.upnl)}">${p.upnl!=null?money(p.upnl):"—"}</span> · liq ≈ ${p.liq!=null?money(p.liq,0):"—"} · ` +
+        `uPnL líquido <span class="${cls(p.upnl)}">${p.upnl!=null?money(p.upnl):"—"}</span>${p.upnlGross!=null?` <span style="color:var(--muted)">(bruto ${money(p.upnlGross)})</span>`:""} · liq ${p.liq!=null?money(p.liq):"—"}${p.source&&p.source.indexOf("api")>=0?" (API Jupiter)":" (aprox.)"}` +
+        `${(p.tpsl||[]).length?" · "+tpslTxt(p):" · sem SL/TP"} · ` +
         `<a href="https://solscan.io/account/${p.pubkey}" target="_blank" rel="noopener">${p.pubkey.slice(0,6)}…${p.pubkey.slice(-4)}</a></div>`).join("")
     : (DATA.perpsChecked ? "Sem posições abertas." : "");
+  const H = DATA.perpsHistory;
+  if (H) {
+    const t = H.totals, T = (x) => `<span class="${cls(x)}">${money(x,0)}</span>`;
+    document.getElementById("perpsSummary").innerHTML =
+      `Realizado (líquido de taxas, reconstruído on-chain desde 1 Out 2026): <b>${T(t.all.net)}</b> em ${t.all.positions} posições fechadas ` +
+      `(${t.all.closeOrders} ordens de fecho, ${t.all.liquidations} liquidações) · bruto ${money(t.all.gross,0)}, taxas ${money(-t.all.fees,0)}<br/>` +
+      `Dezembro: <b>${T(t.december.net)}</b> (${t.decemberOpened} posições abertas: ${t.december.positions} fechadas + ${t.openCount} aberta, ${t.december.liquidations} liquidações) · ` +
+      `Outubro: <b>${T(t.october.net)}</b> (${t.october.positions} posições)`;
+    const R = H.positions.slice().reverse();
+    document.getElementById("perpsHist").innerHTML =
+      `<thead><tr><th>Aberta (PT)</th><th>Fechada (PT)</th><th>Mercado</th><th class="r">Alav.</th><th class="r">Tamanho</th><th class="r">Entrada</th><th class="r">Saída</th><th class="r">Bruto</th><th class="r">Líquido</th><th>Estado</th></tr></thead><tbody>` +
+      R.map(r => {
+        const st = r.status==="liquidated" ? `<b class="down">LIQUIDADA</b>` : r.status==="open" ? `<b>aberta</b>` : (r.partial ? `fecho parcial ×${r.closeOrders}` : "fechada");
+        return `<tr><td>${r.open}</td><td>${r.close||"—"}</td><td>${r.side} ${r.market}</td><td class="r">${r.leverage!=null?r.leverage.toFixed(0)+"x":""}</td><td class="r">${money(r.sizeUsd,0)}</td><td class="r">${money(r.entry)}</td><td class="r">${r.exit!=null?money(r.exit):"—"}</td>` +
+          `<td class="r ${cls(r.gross)}">${r.status==="open"?"—":money(r.gross,0)}</td><td class="r ${cls(r.net)}">${r.net!=null?money(r.net,0):"—"}</td>` +
+          `<td><a href="https://solscan.io/tx/${r.closeSig||r.openSig}" target="_blank" rel="noopener">${st}</a></td></tr>`;
+      }).join("") + `</tbody>`;
+    document.getElementById("perpsNote").innerHTML = "Líquido = PnL bruto menos todas as taxas (abertura, fecho, funding/empréstimo, impacto de preço, liquidação); coincide com USDC recebido menos colateral depositado. A posição aberta ainda não entra nos totais realizados. Dados: eventos do programa Jupiter Perps (PDAs das posições).";
+  }
   document.getElementById("dataAsOf").textContent = DATA.asOf || "";
   document.getElementById("activity").innerHTML = ACTIVITY.map(a =>
     `<div>${a.time} · ${a.text} · <a href="https://solscan.io/tx/${a.sig}" target="_blank" rel="noopener">${a.sig.slice(0,6)}…${a.sig.slice(-4)}</a></div>`).join("");
