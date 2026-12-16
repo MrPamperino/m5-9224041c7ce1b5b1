@@ -124,14 +124,14 @@
 const OWNER = "5MefLSkN3mhKVe3gtXHnz2gjAkrkn6P5r9ufL4wi849r";
 /*DATA_START*/
 const DATA = {
- "asOf": "2026-12-15 23:18:52 PT",
+ "asOf": "2026-12-16 13:31:35 PT",
  "positions": [
   {
    "id": "4rbshw9h",
    "symbol": "BAG",
    "mint": "4RbsHw9H3EayjgfWXq2KaLvbREFua8wkER3gdLViLK3T",
    "holdings": 2796087.97841,
-   "mark": 7.250737510237135e-05,
+   "mark": 8.69753721637711e-05,
    "avg": 0.0002891693977157748,
    "lastBuy": {
     "time": "2026-10-03 00:47:39",
@@ -147,7 +147,7 @@ const DATA = {
    "symbol": "ZCAT",
    "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
    "holdings": 825.48008126,
-   "mark": 0.012723829299207054,
+   "mark": 0.0113252539354752,
    "avg": null
   },
   {
@@ -162,7 +162,7 @@ const DATA = {
    "id": "usdc",
    "symbol": "USDC",
    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-   "holdings": 51647.242677,
+   "holdings": 25823.621339,
    "mark": 1.0,
    "avg": null
   },
@@ -170,9 +170,9 @@ const DATA = {
    "id": "sol",
    "symbol": "SOL",
    "mint": "So11111111111111111111111111111111111111112",
-   "holdings": 0.369371537,
-   "mark": 55.45,
-   "avg": 1.6593861156118261,
+   "holdings": 0.369353975,
+   "mark": 55.0,
+   "avg": 1.6594650159105502,
    "lastBuy": {
     "time": "2026-12-05 13:34:07",
     "qty": 0.011357219,
@@ -184,6 +184,11 @@ const DATA = {
   }
  ],
  "activity": [
+  {
+   "time": "2026-12-16 13:29:04",
+   "sig": "54xbCz6fonomCfdnumbP3V2YayNtyWG5Z71TrvHK9DxtXa2tQoRN89XTzSjVBquRJEhwEcSMd5uH4iFG9o67w5PJ",
+   "text": "Sent 25,823.621338 USDC"
+  },
   {
    "time": "2026-12-14 11:43:33",
    "sig": "4Lm9xiFc8cXLbXNHkiqGv4U2YLtqnhV1u8G5r5xZce2CPa3C8nivpnB9eS7fjyVA3iqTQGNkbTmG63hnHUfSTTnA",
@@ -328,11 +333,6 @@ const DATA = {
    "time": "2026-12-07 10:19:16",
    "sig": "5P6M6qbPUnv7y3fgnCiKQTnSBg7cbai1FNC9qNwrUsBAb44xUGR1BFwPhNbjLRaQ7JGUw6SeMam8XqWf6LU7j8Nz",
    "text": "Sent 51,476.117855 USDC"
-  },
-  {
-   "time": "2026-12-07 03:40:52",
-   "sig": "5tyxkxnZtKJvaU63K6rJwwLdbK44oghfRnvwDxRsacYW2FQVidoNeM68icfCfGvcF3qeTbxKdES9ECn6cf531mhp",
-   "text": "Received 26,274.829452 USDC (zero cost)"
   }
  ],
  "realized": [
@@ -724,7 +724,27 @@ const DATA = {
    "approx": false
   }
  ],
- "perps": [],
+ "perps": [
+  {
+   "pubkey": "C53YkMsavSpt16hCJR8TPCiQSiU45F57jmZ4XJ8h5ZH2",
+   "side": "long",
+   "asset": "BTC",
+   "sizeUsd": 508174.65,
+   "collateralUsd": 25413.55,
+   "entry": 43848.74,
+   "mark": 43853.85,
+   "leverage": 19.99,
+   "upnl": -550.8,
+   "upnlGross": 59.25,
+   "upnlNet": -550.8,
+   "liq": 41774.3,
+   "fees": 610.05,
+   "borrowFees": 0.24,
+   "tpsl": [],
+   "source": "jupiter-perps-api",
+   "openTime": 1797427744
+  }
+ ],
  "perpsChecked": true,
  "perpsHistory": {
   "since": "2026-10-01",
@@ -1128,6 +1148,26 @@ const DATA = {
     "collateralIn": 26955.9,
     "openSig": "3xLQXgmMYUT991ntfNN1RB7XfmznzT2t7JoUWHdxb61axNxUTi7CbZDFZ8PMRFuMCiuBfu4ZWhXsSKnF1gCnLXG2",
     "closeSig": "4Lm9xiFc8cXLbXNHkiqGv4U2YLtqnhV1u8G5r5xZce2CPa3C8nivpnB9eS7fjyVA3iqTQGNkbTmG63hnHUfSTTnA"
+   },
+   {
+    "market": "BTC",
+    "side": "long",
+    "leverage": 20.0,
+    "sizeUsd": 508174.65,
+    "entry": 43848.74,
+    "exit": null,
+    "open": "2026-12-16 13:29",
+    "close": null,
+    "status": "open",
+    "closeOrders": 0,
+    "partial": false,
+    "gross": 0,
+    "fees": 355.72,
+    "net": null,
+    "openFee": 355.72,
+    "collateralIn": 25769.27,
+    "openSig": "54xbCz6fonomCfdnumbP3V2YayNtyWG5Z71TrvHK9DxtXa2tQoRN89XTzSjVBquRJEhwEcSMd5uH4iFG9o67w5PJ",
+    "closeSig": null
    }
   ],
   "totals": {
@@ -1155,9 +1195,9 @@ const DATA = {
     "net": -9537.51,
     "liquidations": 2
    },
-   "positionsOpened": 20,
-   "openCount": 0,
-   "decemberOpened": 18,
+   "positionsOpened": 21,
+   "openCount": 1,
+   "decemberOpened": 19,
    "octoberOpened": 2
   }
  }
