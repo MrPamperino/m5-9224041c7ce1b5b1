@@ -124,14 +124,14 @@
 const OWNER = "5MefLSkN3mhKVe3gtXHnz2gjAkrkn6P5r9ufL4wi849r";
 /*DATA_START*/
 const DATA = {
- "asOf": "2026-12-17 11:31:17 PT",
+ "asOf": "2026-12-17 12:44:49 PT",
  "positions": [
   {
    "id": "4rbshw9h",
    "symbol": "BAG",
    "mint": "4RbsHw9H3EayjgfWXq2KaLvbREFua8wkER3gdLViLK3T",
    "holdings": 2796087.97841,
-   "mark": 6.756786071846502e-05,
+   "mark": 6.566932072483255e-05,
    "avg": 0.0002891693977157748,
    "lastBuy": {
     "time": "2026-10-03 00:47:39",
@@ -147,7 +147,7 @@ const DATA = {
    "symbol": "ZCAT",
    "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
    "holdings": 861.354733887,
-   "mark": 0.012531751200874281,
+   "mark": 0.012287817140357414,
    "avg": null
   },
   {
@@ -159,12 +159,20 @@ const DATA = {
    "avg": null
   },
   {
+   "id": "usdc",
+   "symbol": "USDC",
+   "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "holdings": 34507.389222,
+   "mark": 1.0,
+   "avg": null
+  },
+  {
    "id": "sol",
    "symbol": "SOL",
    "mint": "So11111111111111111111111111111111111111112",
-   "holdings": 0.367402961,
-   "mark": 56.8,
-   "avg": 1.6682772461379265,
+   "holdings": 0.369290436,
+   "mark": 56.91,
+   "avg": 1.6597505384623608,
    "lastBuy": {
     "time": "2026-12-05 13:34:07",
     "qty": 0.011357219,
@@ -173,17 +181,14 @@ const DATA = {
     "tx": "K7fUVAHCBQ8F1VRxXDMnEb42tSioazeyL9JwcDH1gwhYcmhCSndfc3XfRUCcYdv5WB7iQxdynfD8sDfczELgvnt",
     "approx": false
    }
-  },
-  {
-   "id": "usdc",
-   "symbol": "USDC",
-   "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-   "holdings": 0.0,
-   "mark": 1.0,
-   "avg": null
   }
  ],
  "activity": [
+  {
+   "time": "2026-12-17 12:32:40",
+   "sig": "phaf6omLvzZaZErmXDXakB8t6XvM9FZvVGYVWNkwm4j3yTQHsLGNZQ4ffjan2TQ5kxFmQnVZ7mtRiHEG5qE572E",
+   "text": "Received 34,507.389222 USDC (zero cost)"
+  },
   {
    "time": "2026-12-17 11:20:29",
    "sig": "Bk1N1nLDnwnbXGEQUhSe2sopksGDYZt5xQ5n3YdBqVvn7yNwaNR3Vg9xRxsNf7nRHZQooEs62qbg42jzx9xy9R3",
@@ -328,11 +333,6 @@ const DATA = {
    "time": "2026-12-07 11:57:44",
    "sig": "5nE1D13qfACYRuueCMonaMBMC4YH3PCEwjDxaJTWbxg5Zga7f3wnQtdTQ6vbCKTzWs3iMpt7XVbFfxqid6DY6NtE",
    "text": "Received 47,179.183308 USDC (zero cost)"
-  },
-  {
-   "time": "2026-12-07 11:50:31",
-   "sig": "5GicqiUpG7oRGV36x8gDoh6Zo2kE7UFSthKKABjr67kkJgSrrYDQJ1AerPwVz4ZBgEZsUzgzc7cCRAUkZogkKgmr",
-   "text": "Sent 51,856.48914 USDC"
   }
  ],
  "realized": [
@@ -724,33 +724,7 @@ const DATA = {
    "approx": false
   }
  ],
- "perps": [
-  {
-   "pubkey": "6YxzzwDoBdM3cQmw7S4oLMi6ic1JBT1M9p8pqimf1s8z",
-   "side": "short",
-   "asset": "BTC",
-   "sizeUsd": 736812.18,
-   "collateralUsd": 36847.53,
-   "entry": 45746.16,
-   "mark": 45631.12,
-   "leverage": 19.99,
-   "upnl": 968.08,
-   "upnlGross": 1852.93,
-   "upnlNet": 968.08,
-   "liq": 47910.35,
-   "fees": 884.85,
-   "borrowFees": 0.67,
-   "tpsl": [
-    {
-     "type": "sl",
-     "trigger": 45850.0,
-     "sizePct": 100.0
-    }
-   ],
-   "source": "jupiter-perps-api",
-   "openTime": 1797506429
-  }
- ],
+ "perps": [],
  "perpsChecked": true,
  "perpsHistory": {
   "since": "2026-10-01",
@@ -1181,28 +1155,28 @@ const DATA = {
     "leverage": 20.0,
     "sizeUsd": 736812.18,
     "entry": 45746.16,
-    "exit": null,
+    "exit": 45850.0,
     "open": "2026-12-17 11:20",
-    "close": null,
-    "status": "open",
-    "closeOrders": 0,
+    "close": "2026-12-17 12:32",
+    "status": "closed",
+    "closeOrders": 1,
     "partial": false,
-    "gross": 0,
-    "fees": 515.77,
-    "net": null,
+    "gross": -1672.42,
+    "fees": 1183.49,
+    "net": -2855.91,
     "openFee": 515.77,
     "collateralIn": 37363.3,
     "openSig": "Bk1N1nLDnwnbXGEQUhSe2sopksGDYZt5xQ5n3YdBqVvn7yNwaNR3Vg9xRxsNf7nRHZQooEs62qbg42jzx9xy9R3",
-    "closeSig": null
+    "closeSig": "phaf6omLvzZaZErmXDXakB8t6XvM9FZvVGYVWNkwm4j3yTQHsLGNZQ4ffjan2TQ5kxFmQnVZ7mtRiHEG5qE572E"
    }
   ],
   "totals": {
    "all": {
-    "positions": 21,
-    "closeOrders": 25,
-    "gross": 3654.3,
-    "fees": 31379.65,
-    "net": -27725.37,
+    "positions": 22,
+    "closeOrders": 26,
+    "gross": 1981.88,
+    "fees": 32563.14,
+    "net": -30581.28,
     "liquidations": 2
    },
    "october": {
@@ -1214,15 +1188,15 @@ const DATA = {
     "liquidations": 0
    },
    "december": {
-    "positions": 19,
-    "closeOrders": 23,
-    "gross": 6778.04,
-    "fees": 30531.51,
-    "net": -23753.49,
+    "positions": 20,
+    "closeOrders": 24,
+    "gross": 5105.62,
+    "fees": 31715.0,
+    "net": -26609.4,
     "liquidations": 2
    },
    "positionsOpened": 22,
-   "openCount": 1,
+   "openCount": 0,
    "decemberOpened": 20,
    "octoberOpened": 2
   }
