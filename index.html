@@ -124,14 +124,14 @@
 const OWNER = "5MefLSkN3mhKVe3gtXHnz2gjAkrkn6P5r9ufL4wi849r";
 /*DATA_START*/
 const DATA = {
- "asOf": "2026-12-17 12:44:49 PT",
+ "asOf": "2026-12-17 12:58:30 PT",
  "positions": [
   {
    "id": "4rbshw9h",
    "symbol": "BAG",
    "mint": "4RbsHw9H3EayjgfWXq2KaLvbREFua8wkER3gdLViLK3T",
    "holdings": 2796087.97841,
-   "mark": 6.566932072483255e-05,
+   "mark": 6.882286203580211e-05,
    "avg": 0.0002891693977157748,
    "lastBuy": {
     "time": "2026-10-03 00:47:39",
@@ -147,7 +147,7 @@ const DATA = {
    "symbol": "ZCAT",
    "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
    "holdings": 861.354733887,
-   "mark": 0.012287817140357414,
+   "mark": 0.012296470172232855,
    "avg": null
   },
   {
@@ -159,20 +159,12 @@ const DATA = {
    "avg": null
   },
   {
-   "id": "usdc",
-   "symbol": "USDC",
-   "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-   "holdings": 34507.389222,
-   "mark": 1.0,
-   "avg": null
-  },
-  {
    "id": "sol",
    "symbol": "SOL",
    "mint": "So11111111111111111111111111111111111111112",
-   "holdings": 0.369290436,
-   "mark": 56.91,
-   "avg": 1.6597505384623608,
+   "holdings": 0.369270398,
+   "mark": 56.89,
+   "avg": 1.6598406027661063,
    "lastBuy": {
     "time": "2026-12-05 13:34:07",
     "qty": 0.011357219,
@@ -181,9 +173,22 @@ const DATA = {
     "tx": "K7fUVAHCBQ8F1VRxXDMnEb42tSioazeyL9JwcDH1gwhYcmhCSndfc3XfRUCcYdv5WB7iQxdynfD8sDfczELgvnt",
     "approx": false
    }
+  },
+  {
+   "id": "usdc",
+   "symbol": "USDC",
+   "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "holdings": 0.0,
+   "mark": 1.0,
+   "avg": null
   }
  ],
  "activity": [
+  {
+   "time": "2026-12-17 12:48:51",
+   "sig": "4AqvvzPjWTVi9R44hSeJNyqWxXLouEeQe4dnkiKDbdJeHdwkxZ5qaePPpiqxVrZGPuuiaDuPTtWZf31YdkFee59F",
+   "text": "Sent 34,507.389222 USDC"
+  },
   {
    "time": "2026-12-17 12:32:40",
    "sig": "phaf6omLvzZaZErmXDXakB8t6XvM9FZvVGYVWNkwm4j3yTQHsLGNZQ4ffjan2TQ5kxFmQnVZ7mtRiHEG5qE572E",
@@ -328,11 +333,6 @@ const DATA = {
    "time": "2026-12-07 12:04:08",
    "sig": "2qRxnkxVjsSdVzW1uL7gc9skaNLU5AmcdkNenudc4UE7EsPcY1FNcQFMUfrVwNzRxzFDBD8EKHtjyC1vMNfU3euG",
    "text": "Sent 49,517.836224 USDC"
-  },
-  {
-   "time": "2026-12-07 11:57:44",
-   "sig": "5nE1D13qfACYRuueCMonaMBMC4YH3PCEwjDxaJTWbxg5Zga7f3wnQtdTQ6vbCKTzWs3iMpt7XVbFfxqid6DY6NtE",
-   "text": "Received 47,179.183308 USDC (zero cost)"
   }
  ],
  "realized": [
@@ -724,7 +724,27 @@ const DATA = {
    "approx": false
   }
  ],
- "perps": [],
+ "perps": [
+  {
+   "pubkey": "6YxzzwDoBdM3cQmw7S4oLMi6ic1JBT1M9p8pqimf1s8z",
+   "side": "short",
+   "asset": "BTC",
+   "sizeUsd": 1007117.7,
+   "collateralUsd": 33595.74,
+   "entry": 45655.22,
+   "mark": 45607.76,
+   "leverage": 29.97,
+   "upnl": -162.49,
+   "upnlGross": 1046.88,
+   "upnlNet": -162.49,
+   "liq": 47054.89,
+   "fees": 1209.37,
+   "borrowFees": 0.83,
+   "tpsl": [],
+   "source": "jupiter-perps-api",
+   "openTime": 1797511731
+  }
+ ],
  "perpsChecked": true,
  "perpsHistory": {
   "since": "2026-10-01",
@@ -1168,6 +1188,26 @@ const DATA = {
     "collateralIn": 37363.3,
     "openSig": "Bk1N1nLDnwnbXGEQUhSe2sopksGDYZt5xQ5n3YdBqVvn7yNwaNR3Vg9xRxsNf7nRHZQooEs62qbg42jzx9xy9R3",
     "closeSig": "phaf6omLvzZaZErmXDXakB8t6XvM9FZvVGYVWNkwm4j3yTQHsLGNZQ4ffjan2TQ5kxFmQnVZ7mtRiHEG5qE572E"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 30.0,
+    "sizeUsd": 1007117.7,
+    "entry": 45655.22,
+    "exit": null,
+    "open": "2026-12-17 12:48",
+    "close": null,
+    "status": "open",
+    "closeOrders": 0,
+    "partial": false,
+    "gross": 0,
+    "fees": 906.41,
+    "net": null,
+    "openFee": 906.41,
+    "collateralIn": 34502.15,
+    "openSig": "4AqvvzPjWTVi9R44hSeJNyqWxXLouEeQe4dnkiKDbdJeHdwkxZ5qaePPpiqxVrZGPuuiaDuPTtWZf31YdkFee59F",
+    "closeSig": null
    }
   ],
   "totals": {
@@ -1195,9 +1235,9 @@ const DATA = {
     "net": -26609.4,
     "liquidations": 2
    },
-   "positionsOpened": 22,
-   "openCount": 0,
-   "decemberOpened": 20,
+   "positionsOpened": 23,
+   "openCount": 1,
+   "decemberOpened": 21,
    "octoberOpened": 2
   }
  }
