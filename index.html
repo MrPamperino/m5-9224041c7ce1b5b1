@@ -124,14 +124,14 @@
 const OWNER = "5MefLSkN3mhKVe3gtXHnz2gjAkrkn6P5r9ufL4wi849r";
 /*DATA_START*/
 const DATA = {
- "asOf": "2026-12-22 11:53:56 PT",
+ "asOf": "2026-12-22 22:47:05 PT",
  "positions": [
   {
    "id": "4rbshw9h",
    "symbol": "BAG",
    "mint": "4RbsHw9H3EayjgfWXq2KaLvbREFua8wkER3gdLViLK3T",
    "holdings": 2796087.97841,
-   "mark": 6.184798075070848e-05,
+   "mark": 9.299985896254284e-05,
    "avg": 0.0002891693977157748,
    "lastBuy": {
     "time": "2026-10-03 00:47:39",
@@ -147,7 +147,7 @@ const DATA = {
    "symbol": "ZCAT",
    "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
    "holdings": 891.038812415,
-   "mark": 0.012210323857104872,
+   "mark": 0.01891734115826517,
    "avg": null
   },
   {
@@ -159,20 +159,12 @@ const DATA = {
    "avg": null
   },
   {
-   "id": "usdc",
-   "symbol": "USDC",
-   "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-   "holdings": 8898.7599,
-   "mark": 1.0,
-   "avg": null
-  },
-  {
    "id": "sol",
    "symbol": "SOL",
    "mint": "So11111111111111111111111111111111111111112",
-   "holdings": 0.390776118,
-   "mark": 57.53,
-   "avg": 1.5684940091451545,
+   "holdings": 0.390754503,
+   "mark": 61.4,
+   "avg": 1.5685807720557479,
    "lastBuy": {
     "time": "2026-12-05 13:34:07",
     "qty": 0.011357219,
@@ -181,9 +173,22 @@ const DATA = {
     "tx": "K7fUVAHCBQ8F1VRxXDMnEb42tSioazeyL9JwcDH1gwhYcmhCSndfc3XfRUCcYdv5WB7iQxdynfD8sDfczELgvnt",
     "approx": false
    }
+  },
+  {
+   "id": "usdc",
+   "symbol": "USDC",
+   "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "holdings": 0.0,
+   "mark": 1.0,
+   "avg": null
   }
  ],
  "activity": [
+  {
+   "time": "2026-12-22 22:25:29",
+   "sig": "Z9jDK9vW3yBrrM58VjK6drB5FLsGRi9WJEtny1uySeXn9UV5zVXuhac8Cd5szEyZB3qxEFLXPBMNBgkJLRCZj1i",
+   "text": "Sent 8,898.7599 USDC"
+  },
   {
    "time": "2026-12-19 01:00:20",
    "sig": "4uAsT3BUrE26ySpL1W4jyyJMui8prS5tgMm65XpPZXbsn9Mdu9vS8Xc4hgx42xAD685YgRmDK6D5W8P9P8DWCsKb",
@@ -328,11 +333,6 @@ const DATA = {
    "time": "2026-12-07 13:32:47",
    "sig": "5eAdpaWaGPYFSYXrE3H5KTW1JFFgVsq34KCCPgrujhU221fRLjUAnHsJDdmV4BPq58gTJPPTgpbcwyzYUN8deEqt",
    "text": "Sent 1,985.146665 USDC → Plasma One (top-up do cartão) (token acct 9AV4WL…WGh3)"
-  },
-  {
-   "time": "2026-12-07 13:31:20",
-   "sig": "3Tj18cqQDmC5yq7CdH5i38yf1c8vaVvEDDQWaKrxyhjAD2pLRao2sgwwp5mcQgYnNqTys6g333D4XYGKdWZZvvcZ",
-   "text": "Received 15,402.019791 USDC (zero cost)"
   }
  ],
  "realized": [
@@ -724,7 +724,27 @@ const DATA = {
    "approx": false
   }
  ],
- "perps": [],
+ "perps": [
+  {
+   "pubkey": "6YxzzwDoBdM3cQmw7S4oLMi6ic1JBT1M9p8pqimf1s8z",
+   "side": "short",
+   "asset": "BTC",
+   "sizeUsd": 429257.86,
+   "collateralUsd": 8596.06,
+   "entry": 49133.13,
+   "mark": 48440.41,
+   "leverage": 49.93,
+   "upnl": 5536.08,
+   "upnlGross": 6052.01,
+   "upnlNet": 5536.08,
+   "liq": 49984.28,
+   "fees": 515.93,
+   "borrowFees": 0.82,
+   "tpsl": [],
+   "source": "jupiter-perps-api",
+   "openTime": 1797978329
+  }
+ ],
  "perpsChecked": true,
  "perpsHistory": {
   "since": "2026-10-01",
@@ -1228,6 +1248,26 @@ const DATA = {
     "collateralIn": 31275.47,
     "openSig": "2jFYx7x3mBVEbfkMnTNRmv7GGLs3VktsUr3H4qEkCpvdmk28ZhUn1177a2M94Fi8N7ZhKXtgsJfB7A9AMzUAjRe4",
     "closeSig": "4uAsT3BUrE26ySpL1W4jyyJMui8prS5tgMm65XpPZXbsn9Mdu9vS8Xc4hgx42xAD685YgRmDK6D5W8P9P8DWCsKb"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 49.9,
+    "sizeUsd": 429257.86,
+    "entry": 49133.13,
+    "exit": null,
+    "open": "2026-12-22 22:25",
+    "close": null,
+    "status": "open",
+    "closeOrders": 0,
+    "partial": false,
+    "gross": 0,
+    "fees": 300.48,
+    "net": null,
+    "openFee": 300.48,
+    "collateralIn": 8896.54,
+    "openSig": "Z9jDK9vW3yBrrM58VjK6drB5FLsGRi9WJEtny1uySeXn9UV5zVXuhac8Cd5szEyZB3qxEFLXPBMNBgkJLRCZj1i",
+    "closeSig": null
    }
   ],
   "totals": {
@@ -1255,9 +1295,9 @@ const DATA = {
     "net": -52203.63,
     "liquidations": 2
    },
-   "positionsOpened": 25,
-   "openCount": 0,
-   "decemberOpened": 23,
+   "positionsOpened": 26,
+   "openCount": 1,
+   "decemberOpened": 24,
    "octoberOpened": 2
   }
  }
