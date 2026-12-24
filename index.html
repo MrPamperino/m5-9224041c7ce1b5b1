@@ -124,14 +124,14 @@
 const OWNER = "5MefLSkN3mhKVe3gtXHnz2gjAkrkn6P5r9ufL4wi849r";
 /*DATA_START*/
 const DATA = {
- "asOf": "2026-12-23 07:28:49 PT",
+ "asOf": "2026-12-24 15:50:17 PT",
  "positions": [
   {
    "id": "4rbshw9h",
    "symbol": "BAG",
    "mint": "4RbsHw9H3EayjgfWXq2KaLvbREFua8wkER3gdLViLK3T",
    "holdings": 2796087.97841,
-   "mark": 0.00010479618391695082,
+   "mark": 8.802143097204899e-05,
    "avg": 0.0002891693977157748,
    "lastBuy": {
     "time": "2026-10-03 00:47:39",
@@ -146,8 +146,8 @@ const DATA = {
    "id": "hcrlc9vd",
    "symbol": "ZCAT",
    "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
-   "holdings": 891.038812415,
-   "mark": 0.016774136187781875,
+   "holdings": 913.739318448,
+   "mark": 0.016637653802763077,
    "avg": null
   },
   {
@@ -162,7 +162,7 @@ const DATA = {
    "id": "usdc",
    "symbol": "USDC",
    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-   "holdings": 23417.15748,
+   "holdings": 12128.61064,
    "mark": 1.0,
    "avg": null
   },
@@ -170,9 +170,9 @@ const DATA = {
    "id": "sol",
    "symbol": "SOL",
    "mint": "So11111111111111111111111111111111111111112",
-   "holdings": 0.390691378,
-   "mark": 58.91,
-   "avg": 1.568834211642111,
+   "holdings": 0.390568434,
+   "mark": 61.3,
+   "avg": 1.5693280527632194,
    "lastBuy": {
     "time": "2026-12-05 13:34:07",
     "qty": 0.011357219,
@@ -184,6 +184,11 @@ const DATA = {
   }
  ],
  "activity": [
+  {
+   "time": "2026-12-23 08:48:52",
+   "sig": "5diDyNoZyKtp4VX5m7cVDtRTkQiskv5m5W2VLpeSjWt8ddisDnvVyCKkfTGFnySKYCv8D4uQr34udqT8UKP1ErZZ",
+   "text": "Sent 23,417.15748 USDC"
+  },
   {
    "time": "2026-12-23 07:22:02",
    "sig": "51gag7sQuXcnpyELcAFfQCHxNP6kuZNRoXYyXUHiGAFwB1Mz9vfZ9nq6aniyCcqZ3joudc8CqMJdyDzkYQHj6H5t",
@@ -328,11 +333,6 @@ const DATA = {
    "time": "2026-12-07 13:34:54",
    "sig": "RnzsTD8iiAvUFZRFV9ucQ3umxYCXBE6VuihyiWZPAaXyKgoKUCuZfNy9xmd8FJHF8JiX3JG2f28iSha6zCQNRQX",
    "text": "Dust 0.001 USDC (possible address poisoning — never copy the sender)"
-  },
-  {
-   "time": "2026-12-07 13:33:34",
-   "sig": "2svyDZeG5CyPGmKPDH6xY3Pq3BBVHja2Gc1gPQEJohJ2w829HbvBRW4oatXb5W2EPNDZUoK7oeNidKN4fs7cp6m",
-   "text": "Dust 0.0001 USDC (possible address poisoning — never copy the sender)"
   }
  ],
  "realized": [
@@ -1248,15 +1248,75 @@ const DATA = {
     "collateralIn": 8896.54,
     "openSig": "Z9jDK9vW3yBrrM58VjK6drB5FLsGRi9WJEtny1uySeXn9UV5zVXuhac8Cd5szEyZB3qxEFLXPBMNBgkJLRCZj1i",
     "closeSig": "51gag7sQuXcnpyELcAFfQCHxNP6kuZNRoXYyXUHiGAFwB1Mz9vfZ9nq6aniyCcqZ3joudc8CqMJdyDzkYQHj6H5t"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 35.0,
+    "sizeUsd": 793591.55,
+    "entry": 47207.62,
+    "exit": 47000.0,
+    "open": "2026-12-23 08:48",
+    "close": "2026-12-23 14:09",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": 3490.26,
+    "fees": 1449.99,
+    "net": 2040.27,
+    "openFee": 714.23,
+    "collateralIn": 23411.62,
+    "openSig": "5diDyNoZyKtp4VX5m7cVDtRTkQiskv5m5W2VLpeSjWt8ddisDnvVyCKkfTGFnySKYCv8D4uQr34udqT8UKP1ErZZ",
+    "closeSig": "2fCkaj5Q7ZyxXUwoMwwqHEQnSUrpxxAxeUi2twPGHi8d8ehBKw715B1H1PKHdxCkbCKfNBASQu9cdU93oaE156wS"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 35.0,
+    "sizeUsd": 862573.51,
+    "entry": 46883.7,
+    "exit": 46650.0,
+    "open": "2026-12-23 14:16",
+    "close": "2026-12-23 15:52",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": 4299.65,
+    "fees": 1559.91,
+    "net": 2739.74,
+    "openFee": 776.32,
+    "collateralIn": 25445.91,
+    "openSig": "3mVXzSq2Q9TXVtD13VbyFKMfKCU6Vd4eAgcVpPvnzHjhHQMVURffXZtHkfYWYBKHYkYeLZ9dUD9fZwGz3Pt1nJ27",
+    "closeSig": "PcrxzkLoo8neJ9SKe9CmU14EzU2jg3dki12xoDkGsoMCB6cQJxb6reQkBU2Bk8VHFzgLCPxNY7nbBmNpiUyzBjN"
+   },
+   {
+    "market": "BTC",
+    "side": "short",
+    "leverage": 25.0,
+    "sizeUsd": 692181.27,
+    "entry": 46890.8,
+    "exit": 47909.42,
+    "open": "2026-12-23 19:01",
+    "close": "2026-12-24 08:15",
+    "status": "closed",
+    "closeOrders": 1,
+    "partial": false,
+    "gross": -15036.41,
+    "fees": 1015.41,
+    "net": -16051.82,
+    "openFee": 484.53,
+    "collateralIn": 28180.43,
+    "openSig": "4mCFTe2RsSk2bQhGiz5wHDRuM9xbCZD67GtpdscDa8B6twdmQC33dtbjeeuDfLySUtGqNEG2CUFPanZnzQjJsryF",
+    "closeSig": "Qgswn8kRBL1uP15kFNAMCCbtiLTYKayqsLBLiiMX71K1Z6S8o2diYbhYRm4Vf4bgmNJCb1FpF3sc84zT5VaQEv4"
    }
   ],
   "totals": {
    "all": {
-    "positions": 26,
-    "closeOrders": 30,
-    "gross": -3656.65,
-    "fees": 37998.2,
-    "net": -41654.89,
+    "positions": 29,
+    "closeOrders": 33,
+    "gross": -10903.15,
+    "fees": 42023.51,
+    "net": -52926.7,
     "liquidations": 2
    },
    "october": {
@@ -1268,16 +1328,16 @@ const DATA = {
     "liquidations": 0
    },
    "december": {
-    "positions": 24,
-    "closeOrders": 28,
-    "gross": -532.91,
-    "fees": 37150.06,
-    "net": -37683.01,
+    "positions": 27,
+    "closeOrders": 31,
+    "gross": -7779.41,
+    "fees": 41175.37,
+    "net": -48954.82,
     "liquidations": 2
    },
-   "positionsOpened": 26,
+   "positionsOpened": 29,
    "openCount": 0,
-   "decemberOpened": 24,
+   "decemberOpened": 27,
    "octoberOpened": 2
   }
  }
